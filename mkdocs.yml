@@ -1,0 +1,59 @@
+site_name: Learning and Share - mkdocs
+
+theme:
+  name: "material"
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.footer
+    - toc.integrate
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - content.code.annotation
+    - content.code.copy
+
+  language: en
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/toggle-switch-off-outline
+        name: Switch to dark mode
+      primary: red
+      accent:  yellow
+    - scheme: slate
+      toggle:
+        icon: material/toggle-switch
+        name: Switch to light mode
+      primary: blue
+      accent: lime
+
+
+plugins:
+  - mkdocstrings
+  - search
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - pymdownx.blocks.caption
+
+
+extra:
+  social:
+    - icon: fontawesome/brands/github-alt
+      link: https://github.com/felipe-rddi
+
+nav:
+  - Learning and Share: index.md
+  - Step 1, seting up: setup.md 
+  - Step 2, starting new project: start_project.md 
+  - Side quest 1 (docstrings format): side_quest1.md
+  - Step 3, preparing the docs: prepare_docs.md
+  - Step 4, integrating docstrings: get-info-from-docstrings.md
+  - Step 5, Building and hosting: building_and_hosting.md
+
+
+copyright: |
+  &copy; 2025 <a href="https://github.com/felipe-rddi"  target="_blank" rel="noopener">Felipe Ferreira de Freitas</a>
